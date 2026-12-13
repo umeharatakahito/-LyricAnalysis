@@ -1,0 +1,15 @@
+# 歌詞データ・学習済みモデルは著作権・容量のため公開リポジトリに含めない
+csv/
+wk/
+*.csv
+*_wakati.txt
+data.zip
+*.zip
+*.vec
+*.model
+
+# OS / Jupyter 一時ファイル
+.DS_Store
+__MACOSX/
+.ipynb_checkpoints/
+__pycache__/
